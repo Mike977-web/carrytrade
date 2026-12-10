@@ -1,27 +1,27 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>板块5年价格季节图 - 基本面日报</title></head><body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;background:#0f172a"><div class="pt-nav"><style>
-.pt-nav{position:sticky;top:0;z-index:99999;background:#1e293b;border-bottom:1px solid #334155;
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>板块季节性走势 - 基本面日报</title></head><body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif;background:#f5f6f8;color:#111827"><div class="pt-nav"><style>
+.pt-nav{position:sticky;top:0;z-index:99999;background:#fff;border-bottom:1px solid #e5e7eb;
 padding:9px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.pt-nav a{color:#60a5fa;font-size:13px;font-weight:600;text-decoration:none}
-.pt-nav .sep{color:#475569}
-.pt-nav .here{color:#cbd5e1;font-size:13px;font-weight:700}
-.pt-nav .chip{margin-left:auto;background:#14532d;color:#86efac;font-size:12px;font-weight:700;
+.pt-nav a{color:#2563eb;font-size:13px;font-weight:600;text-decoration:none}
+.pt-nav .sep{color:#9ca3af}
+.pt-nav .here{color:#111827;font-size:13px;font-weight:700}
+.pt-nav .chip{margin-left:auto;background:#dcfce7;color:#166534;font-size:12px;font-weight:700;
 border-radius:10px;padding:2px 10px;white-space:nowrap}
 </style>
 <a href="index.html">&#8592; 首页</a><span class="sep">/</span>
 <a href="daily.html">基本面日报</a><span class="sep">/</span>
-<span class="here">板块5年季节图</span>
-<span class="chip">数据 2026-12-09</span></div><div id="seasBox" style="max-width:100%;margin:14px 0;background:#0b1220;border:1px solid #334155;border-radius:12px;padding:14px 14px 8px">
-<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
-<b style="font-size:15px;color:#e2e8f0">📈 板块5年价格季节图</b>
-<select id="seasSector" onchange="seasSectorChange()" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700"></select>
-<select id="seasVar" onchange="seasRender()" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700"></select>
-<span id="seasInfo" style="font-size:12px;color:#94a3b8"></span>
+<span class="here">板块季节性走势</span>
+<span class="chip">数据 2026-12-09</span></div><div style="max-width:1240px;margin:14px auto;padding:0 12px"><div id="seasBox" style="position:relative;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px 10px;margin:14px 0;max-width:100%;box-shadow:0 1px 3px rgba(15,23,42,.05)">
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+<b style="font-size:15px;color:#111827">季节性走势 · 4 年叠加</b>
+<select id="seasSector" onchange="seasSectorChange()" style="background:#fff;color:#111827;border:1px solid #d1d5db;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600"></select>
+<select id="seasVar" onchange="seasRender()" style="background:#fff;color:#111827;border:1px solid #d1d5db;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600"></select>
+<label style="font-size:12.5px;color:#374151;display:flex;align-items:center;gap:4px;margin-left:auto;cursor:pointer">
+<input type="checkbox" id="seasMean" onchange="seasRender()">前 3 年均值</label>
 </div>
-<div style="font-size:11px;color:#64748b;margin-bottom:4px">
-<span style="display:inline-block;width:22px;border-top:3px solid #dc2626;vertical-align:middle;margin-right:4px"></span>最近一年（加粗）
-<span style="display:inline-block;width:22px;border-top:2px solid #64748b;vertical-align:middle;margin:0 4px 0 12px"></span>前四年
-· 背景带区分年份 · 主力连续合约</div>
+<div style="font-size:11.5px;color:#9ca3af;margin:6px 0 2px">横轴 1/1 ～ 12/31 · 纵轴：价格（元/吨） · 悬停查看同日各年数值</div>
+<div id="seasLegend" style="display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#111827;margin-bottom:2px"></div>
 <svg id="seasChart" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:430px"></svg>
+<div id="seasTip" style="position:absolute;display:none;pointer-events:none;background:#fff;border:1px solid #d1d5db;border-radius:8px;box-shadow:0 4px 14px rgba(15,23,42,.15);padding:8px 10px;font-size:12px;color:#111827;z-index:99"></div>
 </div>
 <script>
 (function(){
@@ -29,11 +29,28 @@ var SEAS_DATA = {"EB":[["2021-10-26",9419.0],["2021-10-27",9055.0],["2021-10-28"
 var SEAS_CN = {"SC": "原油", "PX": "对二甲苯", "TA": "PTA", "EG": "乙二醇", "EB": "苯乙烯", "PF": "短纤", "L": "塑料PE", "PP": "聚丙烯", "V": "PVC"};
 var SEAS_SECTORS = {"油-芳烃板块": ["SC", "PX", "TA", "EG", "EB", "PF"], "气煤-烯烃板块": ["L", "PP", "V"]};
 var SEAS_DEFAULT = ["油-芳烃板块","TA"];
-function seasFmt(v){ return v>=10000 ? (v/10000).toFixed(2)+'万' : v.toFixed(v<10?2:0); }
+var SEAS_YCOLORS = ["#2f5fd0", "#8a5fd0", "#4ba3a8", "#d08a3e"];  // 当前年在前
+var SEAS_GEOM = null;   // {x0,x1,y0,y1,P,iw,ih,years:[{year,color,pts,mean}]}
+function seasFmtY(v){ return v>=1000 ? Math.round(v).toLocaleString() : v.toFixed(2); }
+function seasMx(dateStr){ // -> [1..12, 0..1) 月份小数
+  var p = dateStr.split('-'); var mo=+p[1], da=+p[2];
+  var dim=[31,28,31,30,31,30,31,31,30,31,30,31];
+  if(+p[0]%4===0&&(+p[0]%100!==0||+p[0]%400===0)) dim[1]=29;
+  return mo + (da-1)/dim[mo-1];
+}
+function seasSplit(rows){
+  var by = {}, years=[];
+  rows.forEach(function(r){
+    var y = r[0].slice(0,4);
+    if(!by[y]){ by[y]=[]; years.push(y); }
+    by[y].push([seasMx(r[0]), r[1], r[0]]);
+  });
+  years.sort(function(a,b){return a<b?-1:1;});
+  return {by:by, years:years};
+}
 function seasInitSel(){
   var ss = document.getElementById('seasSector');
-  ss.innerHTML = Object.keys(SEAS_SECTORS).map(function(s){
-    return '<option value="'+s+'">'+s+'</option>'; }).join('');
+  ss.innerHTML = Object.keys(SEAS_SECTORS).map(function(s){return '<option value="'+s+'">'+s+'</option>';}).join('');
   var defS = SEAS_SECTORS[SEAS_DEFAULT[0]] ? SEAS_DEFAULT[0] : Object.keys(SEAS_SECTORS)[0];
   ss.value = defS;
   seasSectorChange(true);
@@ -42,74 +59,129 @@ function seasSectorChange(keep){
   var s = document.getElementById('seasSector').value;
   var sv = document.getElementById('seasVar');
   var defV = (keep===true) ? SEAS_DEFAULT[1] : SEAS_SECTORS[s][0];
-  sv.innerHTML = SEAS_SECTORS[s].map(function(c){
-    return '<option value="'+c+'">'+c+' '+SEAS_CN[c]+'</option>'; }).join('');
+  sv.innerHTML = SEAS_SECTORS[s].map(function(c){return '<option value="'+c+'">'+c+' '+SEAS_CN[c]+'</option>';}).join('');
   sv.value = SEAS_SECTORS[s].indexOf(defV)>=0 ? defV : SEAS_SECTORS[s][0];
   seasRender();
 }
 function seasRender(){
-  var box = document.getElementById('seasChart');
-  if(!box) return;
+  var svg = document.getElementById('seasChart');
+  if(!svg) return;
   var code = document.getElementById('seasVar').value;
   var rows = SEAS_DATA[code]; if(!rows) return;
-  var W = Math.max(640, box.clientWidth||box.parentElement.clientWidth||1100), H = 430;
-  var P = {l:64, r:70, t:26, b:52};
-  var iw = W-P.l-P.r, ih = H-P.t-P.b;
-  var xs = rows.map(function(r){return new Date(r[0]).getTime();});
-  var ys = rows.map(function(r){return r[1];});
-  var x0 = Math.min.apply(null,xs), x1 = Math.max.apply(null,xs);
-  var y0 = Math.min.apply(null,ys), y1 = Math.max.apply(null,ys);
-  var pad = (y1-y0)*0.06 || 1; y0-=pad; y1+=pad;
-  function X(t){ return P.l + (t-x0)/(x1-x0)*iw; }
+  var sp = seasSplit(rows);
+  var years = sp.years.slice(-4);                 // 最近4年
+  var curY = years[years.length-1];
+  var showMean = document.getElementById('seasMean').checked;
+  // 颜色: 当前年深蓝，往前紫/青/橙
+  var ycol = {}; years.forEach(function(y,i){ ycol[y] = SEAS_YCOLORS[years.length-1-i]; });
+  // 均值线数据（前3年）
+  var meanPts = null;
+  if(showMean && years.length>=2){
+    var prev = years.slice(0, -1);
+    var acc = {};
+    prev.forEach(function(y){
+      sp.by[y].forEach(function(p){
+        var k = Math.round(p[0]*50);   // 月内分桶
+        if(!acc[k]) acc[k]=[0,0];
+        acc[k][0]+=p[1]; acc[k][1]++;
+      });
+    });
+    meanPts = Object.keys(acc).map(function(k){ return [+k/50, acc[k][0]/acc[k][1]]; }).sort(function(a,b){return a[0]-b[0];});
+  }
+  // Y 范围
+  var ys=[], ptsByYear={};
+  years.forEach(function(y){
+    var pts = sp.by[y].slice();
+    pts.sort(function(a,b){return a[0]-b[0];});
+    ptsByYear[y]=pts;
+    pts.forEach(function(p){ys.push(p[1]);});
+  });
+  if(meanPts) meanPts.forEach(function(p){ys.push(p[1]);});
+  var y0=Math.min.apply(null,ys), y1=Math.max.apply(null,ys);
+  var pad=(y1-y0)*0.07||1; y0-=pad; y1+=pad;
+  var W = Math.max(640, svg.clientWidth||svg.parentElement.clientWidth||1100), H=430;
+  var P={l:70,r:24,t:16,b:34}, iw=W-P.l-P.r, ih=H-P.t-P.b;
+  function X(m){ return P.l + (m-1)/11*iw; }   // m∈[1,12]
   function Y(v){ return P.t + (1-(v-y0)/(y1-y0))*ih; }
-  var s = '';
-  var yr0 = new Date(x0).getFullYear(), yr1 = new Date(x1).getFullYear();
-  for(var y=yr0; y<=yr1; y++){
-    var a = Math.max(x0, new Date(y+'-01-01').getTime());
-    var b = Math.min(x1, new Date((y+1)+'-01-01').getTime());
-    if(b<=x0||a>=x1) continue;
-    if((y-yr0)%2==0) s += '<rect x="'+X(a)+'" y="'+P.t+'" width="'+(X(b)-X(a))+'" height="'+ih+'" fill="rgba(148,163,184,0.07)"/>';
-    s += '<line x1="'+X(a)+'" y1="'+P.t+'" x2="'+X(a)+'" y2="'+(P.t+ih)+'" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>';
+  function path(pts,color,w,dash){
+    if(!pts||pts.length<2) return '';
+    var d='M'+X(pts[0][0]).toFixed(1)+','+Y(pts[0][1]).toFixed(1);
+    for(var i=1;i<pts.length;i++) d+='L'+X(pts[i][0]).toFixed(1)+','+Y(pts[i][1]).toFixed(1);
+    return '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="7 5"':'')+' stroke-linejoin="round" stroke-linecap="round"/>';
   }
-  for(var i=0;i<=6;i++){
-    var v = y0+(y1-y0)*i/6, yy = Y(v);
-    s += '<line x1="'+P.l+'" y1="'+yy+'" x2="'+(P.l+iw)+'" y2="'+yy+'" stroke="rgba(51,65,85,0.55)" stroke-width="1"/>'
-       + '<text x="'+(P.l-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12" fill="#94a3b8">'+seasFmt(v)+'</text>';
+  var s='';
+  // 水平浅网格 + Y刻度(2位小数风格)
+  for(var i=0;i<=5;i++){
+    var v=y0+(y1-y0)*i/5, yy=Y(v);
+    s+='<line x1="'+P.l+'" y1="'+yy+'" x2="'+(P.l+iw)+'" y2="'+yy+'" stroke="#e8e8e8" stroke-width="1"/>'
+      +'<text x="'+(P.l-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="11.5" fill="#9ca3af">'+seasFmtY(v)+'</text>';
   }
-  for(var y2=yr0+1; y2<=yr1; y2++){
-    var t = new Date(y2+'-01-01').getTime();
-    if(t<x0||t>x1) continue;
-    s += '<text x="'+X(t)+'" y="'+(P.t+ih+20)+'" text-anchor="middle" font-size="12.5" font-weight="600" fill="#94a3b8">'+(y2-1)+'-'+String(y2).slice(2)+'</text>';
+  // X轴月刻度 1月~12月
+  var MON=['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+  for(var m=1;m<=12;m++){
+    s+='<text x="'+X(m).toFixed(1)+'" y="'+(P.t+ih+18)+'" text-anchor="middle" font-size="12" fill="#9ca3af">'+MON[m-1]+'</text>';
   }
-  s += '<text x="'+(P.l+iw)+'" y="'+(P.t+ih+20)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#cbd5e1">'+new Date(x1).getFullYear()+'</text>';
-  function path(t0,t1,color,width){
-    var d='', seg=false;
-    for(var i=0;i<rows.length;i++){
-      var t=xs[i];
-      if(t<t0||t>t1){ seg=false; continue; }
-      d += (seg?'L':'M')+X(t).toFixed(1)+','+Y(ys[i]).toFixed(1);
-      seg=true;
-    }
-    return d ? '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round"/>' : '';
-  }
-  var cutoff = x1 - 365.25*86400*1000;
-  s += path(x0, cutoff, '#64748b', 2);
-  s += path(cutoff, x1, '#dc2626', 3.4);
-  var lx=X(x1), ly=Y(ys[ys.length-1]);
-  s += '<circle cx="'+lx+'" cy="'+ly+'" r="4.5" fill="#dc2626"/>'
-     + '<text x="'+(lx+8)+'" y="'+(ly+4)+'" font-size="13" font-weight="700" fill="#f87171">'+seasFmt(ys[ys.length-1])+'</text>';
-  s += '<line x1="'+P.l+'" y1="'+(P.t+ih)+'" x2="'+(P.l+iw)+'" y2="'+(P.t+ih)+'" stroke="#475569" stroke-width="1.5"/>';
-  s += '<rect x="'+P.l+'" y="'+P.t+'" width="'+iw+'" height="'+ih+'" fill="none" stroke="#263349" stroke-width="1"/>';
-  box.setAttribute('viewBox','0 0 '+W+' '+H);
-  box.innerHTML = s;
-  var d0=rows[0][0], d1=rows[rows.length-1][0];
-  document.getElementById('seasInfo').textContent =
-    code+' '+SEAS_CN[code]+' · '+d0+' ~ '+d1+' · '+rows.length+'个交易日 · 最新收盘 '+seasFmt(ys[ys.length-1]);
+  s+='<line x1="'+P.l+'" y1="'+(P.t+ih)+'" x2="'+(P.l+iw)+'" y2="'+(P.t+ih)+'" stroke="#d1d5db" stroke-width="1.5"/>';
+  // 旧年 -> 当前年顺序绘制
+  years.slice(0,-1).forEach(function(y){ s+=path(ptsByYear[y], ycol[y], 1.6); });
+  s+=path(ptsByYear[curY], ycol[curY], 2.1);
+  if(meanPts) s+=path(meanPts, '#374151', 2, true);
+  // 悬停辅助线
+  s+='<line id="seasHoverLine" x1="0" y1="'+P.t+'" x2="0" y2="'+(P.t+ih)+'" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3" style="display:none"/>';
+  svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  svg.innerHTML=s;
+  SEAS_GEOM={x0:P.l,x1:P.l+iw,y0:y0,y1:y1,P:P,iw:iw,ih:ih,years:years,ycol:ycol,ptsByYear:ptsByYear,curY:curY,meanPts:meanPts,code:code};
+  // 图例
+  var lg='';
+  years.forEach(function(y){
+    lg+='<span style="display:inline-flex;align-items:center;gap:5px">'
+      +'<span style="display:inline-block;width:20px;border-top:'+(y===curY?'3px solid':'2px solid')+' '+ycol[y]+'"></span>'
+      +'<b>'+y+' 年</b><span style="color:#9ca3af;font-size:11px">'+ptsByYear[y].length+'</span></span>';
+  });
+  if(meanPts) lg+='<span style="display:inline-flex;align-items:center;gap:5px"><span style="display:inline-block;width:20px;border-top:2px dashed #374151"></span>前 '+years.slice(0,-1).length+' 年均值</span>';
+  document.getElementById('seasLegend').innerHTML=lg;
+  seasBindHover(svg);
 }
-window.seasSectorChange = seasSectorChange;
-window.seasRender = seasRender;
+function seasBindHover(svg){
+  svg.onmousemove=function(ev){
+    if(!SEAS_GEOM) return;
+    var g=SEAS_GEOM;
+    var r=svg.getBoundingClientRect();
+    var mx=(ev.clientX-r.left)*(r.width?svg.viewBox.baseVal.width/r.width:1);
+    if(mx<g.x0||mx>g.x1){seasHideTip();return;}
+    var m=1+(mx-g.x0)/g.iw*11;
+    var MOND=[31,28,31,30,31,30,31,31,30,31,30,31];
+    var mo=Math.min(12,Math.max(1,Math.floor(m)));
+    var da=Math.max(1,Math.min(MOND[mo-1],Math.round((m-mo)*MOND[mo-1])+1));
+    var mmdd=(mo<10?'0':'')+mo+'-'+(da<10?'0':'')+da;
+    var html='<div style="font-weight:700;margin-bottom:4px">'+mmdd+'（月-日）</div>';
+    g.years.slice().reverse().forEach(function(y){
+      var pts=g.ptsByYear[y], best=null;
+      for(var i=0;i<pts.length;i++){var d=Math.abs(pts[i][0]-m); if(best===null||d<best.d) best={d:d,v:pts[i][1],t:pts[i][2]};}
+      if(best&&best.d<0.12)
+        html+='<div style="display:flex;align-items:center;gap:6px;margin:1px 0">'
+          +'<span style="display:inline-block;width:14px;border-top:'+(y===g.curY?'3px solid':'2px solid')+' '+g.ycol[y]+'"></span>'
+          +'<span style="min-width:52px">'+y+'</span><span style="font-weight:700">'+seasFmtY(best.v)+'</span>'
+          +'<span style="color:#9ca3af;font-size:10.5px">'+best.t.slice(5)+'</span></div>';
+    });
+    var box=document.getElementById('seasBox'), tip=document.getElementById('seasTip');
+    var br=box.getBoundingClientRect();
+    tip.innerHTML=html; tip.style.display='block';
+    var tx=ev.clientX-br.left+14, ty=ev.clientY-br.top-10;
+    if(tx+170>br.width) tx=ev.clientX-br.left-180;
+    tip.style.left=tx+'px'; tip.style.top=ty+'px';
+    var hl=document.getElementById('seasHoverLine');
+    if(hl){hl.setAttribute('x1',mx);hl.setAttribute('x2',mx);hl.style.display='';}
+  };
+  svg.onmouseleave=seasHideTip;
+}
+function seasHideTip(){
+  var t=document.getElementById('seasTip'); if(t) t.style.display='none';
+  var h=document.getElementById('seasHoverLine'); if(h) h.style.display='none';
+}
+window.seasSectorChange=seasSectorChange; window.seasRender=seasRender;
 window.addEventListener('resize', seasRender);
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', seasInitSel);
 else seasInitSel();
 })();
-</script><div style="text-align:center;font-size:11px;color:#475569;padding:14px;line-height:1.8">数据源: 新浪财经主力连续合约日线（经akshare） · 与基本面日报同批更新<br>&#9888; 仅供研究参考，不构成投资建议</div></body></html>
+</script></div><div style="text-align:center;font-size:11px;color:#9ca3af;padding:14px;line-height:1.8">数据源: 新浪财经主力连续合约日线（经akshare） · 与基本面日报同批更新<br>&#9888; 仅供研究参考，不构成投资建议</div></body></html>
