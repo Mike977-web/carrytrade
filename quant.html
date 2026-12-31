@@ -52,27 +52,27 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
 <div class="header">
   <h1>📈 EMA 两级共振趋势策略</h1>
   <div class="sub">大级别(周线): 价在EMA60上方+斜率向上=多头环境 ｜ 小级别(2h): EMA26/60金叉+ADX&gt;20=入场<br>止损: ATR(14)×2.5 · 共振=周线方向与2h信号一致</div>
-  <div class="time">数据更新: 2026-12-30 19:31:13</div>
+  <div class="time">数据更新: 2026-12-31 19:31:36</div>
 </div>
 
 <div class="summary">
-  <div class="s-item s-green"><span class="s-num">0</span><span class="s-lab">多头共振</span></div>
+  <div class="s-item s-green"><span class="s-num">1</span><span class="s-lab">多头共振</span></div>
   <div class="s-item s-red"><span class="s-num">0</span><span class="s-lab">空头共振</span></div>
-  <div class="s-item s-yellow"><span class="s-num">18</span><span class="s-lab">多头待命</span></div>
-  <div class="s-item s-orange"><span class="s-num">38</span><span class="s-lab">空头待命</span></div>
-  <div class="s-item"><span class="s-num" style="color:#6b7280">78</span><span class="s-lab">监控品种</span></div>
+  <div class="s-item s-yellow"><span class="s-num">23</span><span class="s-lab">多头待命</span></div>
+  <div class="s-item s-orange"><span class="s-num">35</span><span class="s-lab">空头待命</span></div>
+  <div class="s-item"><span class="s-num" style="color:#6b7280">77</span><span class="s-lab">监控品种</span></div>
 </div>
 
 <div class="sector-bar">
   <span class="sector-label">板块筛选:</span>
-  <div class="sector-btn active" data-sector="all">全部(78)</div>
-  <div class="sector-btn" data-sector="能源化工">能源化工(23)</div><div class="sector-btn" data-sector="农产品">农产品(18)</div><div class="sector-btn" data-sector="金属">金属(15)</div><div class="sector-btn" data-sector="黑色建材">黑色建材(11)</div><div class="sector-btn" data-sector="金融">金融(9)</div><div class="sector-btn" data-sector="其他">其他(2)</div>
+  <div class="sector-btn active" data-sector="all">全部(77)</div>
+  <div class="sector-btn" data-sector="能源化工">能源化工(22)</div><div class="sector-btn" data-sector="农产品">农产品(18)</div><div class="sector-btn" data-sector="金属">金属(15)</div><div class="sector-btn" data-sector="黑色建材">黑色建材(11)</div><div class="sector-btn" data-sector="金融">金融(9)</div><div class="sector-btn" data-sector="其他">其他(2)</div>
 </div>
 
 <div class="note">⚠️ 2小时K线需在交易时段才有实时数据；非交易时段/收盘后用最近已收K线计算。信号按共振强度排序，仅供研究参考。</div>
 
 <div class="section">
-  <h2>📋 全品种信号榜 (78个品种，按共振强度排序)</h2>
+  <h2>📋 全品种信号榜 (77个品种，按共振强度排序)</h2>
   <div class="table-wrap">
     <table>
       <thead><tr>
@@ -84,35 +84,68 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
         <th>综合信号</th><th>说明</th>
       </tr></thead>
       <tbody>
-        <tr class="row-多头待命" data-sector="能源化工">
+        <tr class="row-多头共振" data-sector="能源化工">
+          <td class="c-code">bz</td>
+          <td class="c-name">纯苯主连</td>
+          <td class="c-sec">能源化工</td>
+          <td>🟢多</td>
+          <td>✅金叉</td>
+          <td style="color:#16a34a;font-weight:600">25.9</td>
+          <td class="c-entry">7798.0</td>
+          <td class="c-stop">7579.35</td>
+          <td><span class="sig-badge" style="color:#16a34a;background:#dcfce7">多头共振</span></td>
+          <td class="c-reason">周线多头环境，2h金叉且ADX25.9>20</td>
+        </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">MA</td>
           <td class="c-name">甲醇主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">39.1</td>
+          <td style="color:#9ca3af;font-weight:600">19.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.1偏弱</td>
+        </tr><tr class="row-多头待命" data-sector="能源化工">
+          <td class="c-code">PF</td>
+          <td class="c-name">短纤主连</td>
+          <td class="c-sec">能源化工</td>
+          <td>🟢多</td>
+          <td>✅金叉</td>
+          <td style="color:#9ca3af;font-weight:600">18.7</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
+          <td class="c-reason">周线多头，2h EMA26>60，ADX18.7偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">PL</td>
           <td class="c-name">丙烯主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">16.9</td>
+          <td style="color:#9ca3af;font-weight:600">16.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX16.9偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX16.0偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">PR</td>
           <td class="c-name">瓶片主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">38.8</td>
+          <td style="color:#9ca3af;font-weight:600">19.1</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.1偏弱</td>
+        </tr><tr class="row-多头待命" data-sector="能源化工">
+          <td class="c-code">PX</td>
+          <td class="c-name">对二甲苯主连</td>
+          <td class="c-sec">能源化工</td>
+          <td>🟢多</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">20.4</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -123,7 +156,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">26.8</td>
+          <td style="color:#16a34a;font-weight:600">26.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -134,29 +167,29 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.0</td>
+          <td style="color:#9ca3af;font-weight:600">14.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX15.0偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX14.2偏弱</td>
         </tr><tr class="row-多头待命" data-sector="金融">
           <td class="c-code">T</td>
           <td class="c-name">债十主连</td>
           <td class="c-sec">金融</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">19.7</td>
+          <td style="color:#9ca3af;font-weight:600">17.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.7偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX17.3偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">TA</td>
           <td class="c-name">PTA主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">22.9</td>
+          <td style="color:#16a34a;font-weight:600">22.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -167,73 +200,95 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金融</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">20.8</td>
+          <td style="color:#9ca3af;font-weight:600">17.9</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX17.9偏弱</td>
         </tr><tr class="row-多头待命" data-sector="金融">
           <td class="c-code">TL</td>
           <td class="c-name">债三十主连</td>
           <td class="c-sec">金融</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">28.3</td>
+          <td style="color:#9ca3af;font-weight:600">19.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.1偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">UR</td>
           <td class="c-name">尿素主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">19.8</td>
+          <td style="color:#16a34a;font-weight:600">22.4</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.8偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+        </tr><tr class="row-多头待命" data-sector="金属">
+          <td class="c-code">bc</td>
+          <td class="c-name">国际铜主连</td>
+          <td class="c-sec">金属</td>
+          <td>🟢多</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">39.0</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">br</td>
           <td class="c-name">丁橡胶主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">18.2</td>
+          <td style="color:#16a34a;font-weight:600">20.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX18.2偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">bu</td>
           <td class="c-name">沥青主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">17.9</td>
+          <td style="color:#9ca3af;font-weight:600">14.9</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX17.9偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX14.9偏弱</td>
+        </tr><tr class="row-多头待命" data-sector="金属">
+          <td class="c-code">cu</td>
+          <td class="c-name">沪铜主连</td>
+          <td class="c-sec">金属</td>
+          <td>🟢多</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">36.4</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
-          <td class="c-code">bz</td>
-          <td class="c-name">纯苯主连</td>
+          <td class="c-code">fu</td>
+          <td class="c-name">燃油主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">12.0</td>
+          <td style="color:#9ca3af;font-weight:600">19.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX12.0偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX19.2偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">nr</td>
           <td class="c-name">20号胶主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">30.9</td>
+          <td style="color:#16a34a;font-weight:600">21.9</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -244,29 +299,29 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">18.2</td>
+          <td style="color:#16a34a;font-weight:600">27.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX18.2偏弱</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">pg</td>
           <td class="c-name">LPG主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">20.4</td>
+          <td style="color:#9ca3af;font-weight:600">17.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
-          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉，ADX17.2偏弱</td>
         </tr><tr class="row-多头待命" data-sector="能源化工">
           <td class="c-code">ru</td>
           <td class="c-name">橡胶主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">31.6</td>
+          <td style="color:#16a34a;font-weight:600">22.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -277,7 +332,18 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">22.4</td>
+          <td style="color:#16a34a;font-weight:600">28.0</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
+          <td class="c-reason">周线多头，2h EMA26>60但未金叉</td>
+        </tr><tr class="row-多头待命" data-sector="金属">
+          <td class="c-code">zn</td>
+          <td class="c-name">沪锌主连</td>
+          <td class="c-sec">金属</td>
+          <td>🟢多</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">30.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ca8a04;background:#fef9c3">多头待命</span></td>
@@ -288,7 +354,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">59.1</td>
+          <td style="color:#16a34a;font-weight:600">55.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -299,7 +365,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">46.4</td>
+          <td style="color:#16a34a;font-weight:600">39.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -310,51 +376,51 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">25.8</td>
+          <td style="color:#9ca3af;font-weight:600">18.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX18.2偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">CY</td>
           <td class="c-name">棉纱主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">25.9</td>
+          <td style="color:#9ca3af;font-weight:600">19.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX19.6偏弱</td>
         </tr><tr class="row-空头待命" data-sector="金融">
           <td class="c-code">IC</td>
           <td class="c-name">中证主连</td>
           <td class="c-sec">金融</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">12.3</td>
+          <td style="color:#16a34a;font-weight:600">20.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX12.3偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
         </tr><tr class="row-空头待命" data-sector="金融">
           <td class="c-code">IF</td>
           <td class="c-name">沪深主连</td>
           <td class="c-sec">金融</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">19.1</td>
+          <td style="color:#16a34a;font-weight:600">27.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX19.1偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
         </tr><tr class="row-空头待命" data-sector="金融">
           <td class="c-code">IH</td>
           <td class="c-name">上证主连</td>
           <td class="c-sec">金融</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">20.4</td>
+          <td style="color:#16a34a;font-weight:600">30.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -365,40 +431,40 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金融</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.0</td>
+          <td style="color:#16a34a;font-weight:600">21.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.0偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">OI</td>
           <td class="c-name">菜油主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.3</td>
+          <td style="color:#9ca3af;font-weight:600">19.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.3偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX19.6偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">PK</td>
           <td class="c-name">花生仁主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">17.5</td>
+          <td style="color:#16a34a;font-weight:600">20.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.5偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">RM</td>
           <td class="c-name">菜粕主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">51.1</td>
+          <td style="color:#16a34a;font-weight:600">42.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -409,7 +475,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">能源化工</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">31.8</td>
+          <td style="color:#16a34a;font-weight:600">29.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -420,51 +486,51 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.9</td>
+          <td style="color:#9ca3af;font-weight:600">17.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.9偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.6偏弱</td>
         </tr><tr class="row-空头待命" data-sector="金属">
           <td class="c-code">ag</td>
           <td class="c-name">沪银主连</td>
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">14.2</td>
+          <td style="color:#9ca3af;font-weight:600">16.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX14.2偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX16.6偏弱</td>
         </tr><tr class="row-空头待命" data-sector="金属">
           <td class="c-code">al</td>
           <td class="c-name">沪铝主连</td>
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">14.3</td>
+          <td style="color:#9ca3af;font-weight:600">15.4</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX14.3偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.4偏弱</td>
         </tr><tr class="row-空头待命" data-sector="金属">
           <td class="c-code">ao</td>
           <td class="c-name">氧化铝主连</td>
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.0</td>
+          <td style="color:#16a34a;font-weight:600">21.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.0偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
         </tr><tr class="row-空头待命" data-sector="金属">
           <td class="c-code">au</td>
           <td class="c-name">沪金主连</td>
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">20.3</td>
+          <td style="color:#16a34a;font-weight:600">22.4</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -475,7 +541,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">34.3</td>
+          <td style="color:#16a34a;font-weight:600">29.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -486,40 +552,18 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">13.7</td>
+          <td style="color:#9ca3af;font-weight:600">16.4</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX13.7偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX16.4偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">cs</td>
           <td class="c-name">淀粉主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">20.7</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
-        </tr><tr class="row-空头待命" data-sector="金融">
-          <td class="c-code">ec</td>
-          <td class="c-name">欧线集运主连</td>
-          <td class="c-sec">金融</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">54.7</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
-        </tr><tr class="row-空头待命" data-sector="能源化工">
-          <td class="c-code">fu</td>
-          <td class="c-name">燃油主连</td>
-          <td class="c-sec">能源化工</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">25.0</td>
+          <td style="color:#16a34a;font-weight:600">20.9</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -530,7 +574,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">22.2</td>
+          <td style="color:#16a34a;font-weight:600">21.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -541,7 +585,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">25.7</td>
+          <td style="color:#16a34a;font-weight:600">22.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -552,7 +596,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">23.3</td>
+          <td style="color:#16a34a;font-weight:600">24.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -563,40 +607,29 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.2</td>
+          <td style="color:#9ca3af;font-weight:600">18.7</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.2偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX18.7偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">lh</td>
           <td class="c-name">生猪主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">31.3</td>
+          <td style="color:#16a34a;font-weight:600">26.7</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
           <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
-        </tr><tr class="row-空头待命" data-sector="能源化工">
-          <td class="c-code">lu</td>
-          <td class="c-name">低硫燃料油主连</td>
-          <td class="c-sec">能源化工</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">14.5</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX14.5偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">m</td>
           <td class="c-name">豆粕主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">60.7</td>
+          <td style="color:#16a34a;font-weight:600">25.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -607,29 +640,40 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">17.4</td>
+          <td style="color:#9ca3af;font-weight:600">17.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.4偏弱</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.5偏弱</td>
+        </tr><tr class="row-空头待命" data-sector="金属">
+          <td class="c-code">pb</td>
+          <td class="c-name">沪铅主连</td>
+          <td class="c-sec">金属</td>
+          <td>🔴空</td>
+          <td>—</td>
+          <td style="color:#9ca3af;font-weight:600">12.5</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX12.5偏弱</td>
         </tr><tr class="row-空头待命" data-sector="黑色建材">
           <td class="c-code">rb</td>
           <td class="c-name">螺纹主连</td>
           <td class="c-sec">黑色建材</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">21.5</td>
+          <td style="color:#9ca3af;font-weight:600">17.7</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.7偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">rr</td>
           <td class="c-name">粳米主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">44.3</td>
+          <td style="color:#16a34a;font-weight:600">43.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -640,18 +684,18 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">能源化工</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">22.4</td>
+          <td style="color:#9ca3af;font-weight:600">17.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX17.3偏弱</td>
         </tr><tr class="row-空头待命" data-sector="金属">
           <td class="c-code">si</td>
           <td class="c-name">工业硅主连</td>
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">37.5</td>
+          <td style="color:#16a34a;font-weight:600">41.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -662,7 +706,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">24.8</td>
+          <td style="color:#16a34a;font-weight:600">24.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
@@ -673,62 +717,29 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">能源化工</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">28.3</td>
+          <td style="color:#16a34a;font-weight:600">33.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
           <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
-        </tr><tr class="row-空头待命" data-sector="黑色建材">
-          <td class="c-code">ss</td>
-          <td class="c-name">不锈钢主连</td>
-          <td class="c-sec">黑色建材</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">16.3</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX16.3偏弱</td>
         </tr><tr class="row-空头待命" data-sector="农产品">
           <td class="c-code">y</td>
           <td class="c-name">豆油主连</td>
           <td class="c-sec">农产品</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">25.6</td>
+          <td style="color:#9ca3af;font-weight:600">15.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#ea580c;background:#ffedd5">空头待命</span></td>
-          <td class="c-reason">周线空头，2h EMA26<60但未死叉</td>
+          <td class="c-reason">周线空头，2h EMA26<60但未死叉，ADX15.1偏弱</td>
         </tr><tr class="row-观望" data-sector="黑色建材">
           <td class="c-code">FG</td>
           <td class="c-name">玻璃主连</td>
           <td class="c-sec">黑色建材</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">26.5</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="能源化工">
-          <td class="c-code">PF</td>
-          <td class="c-name">短纤主连</td>
-          <td class="c-sec">能源化工</td>
-          <td>🟢多</td>
-          <td>❌死叉</td>
-          <td style="color:#16a34a;font-weight:600">22.5</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线多，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="能源化工">
-          <td class="c-code">PX</td>
-          <td class="c-name">对二甲苯主连</td>
-          <td class="c-sec">能源化工</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">23.9</td>
+          <td style="color:#16a34a;font-weight:600">23.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -739,7 +750,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">31.3</td>
+          <td style="color:#16a34a;font-weight:600">40.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -750,7 +761,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金融</td>
           <td>⚪平</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">18.1</td>
+          <td style="color:#9ca3af;font-weight:600">16.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -761,40 +772,29 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">农产品</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">54.3</td>
+          <td style="color:#16a34a;font-weight:600">33.7</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
           <td class="c-reason">周线多，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="金属">
-          <td class="c-code">bc</td>
-          <td class="c-name">国际铜主连</td>
-          <td class="c-sec">金属</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">40.3</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="金属">
-          <td class="c-code">cu</td>
-          <td class="c-name">沪铜主连</td>
-          <td class="c-sec">金属</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">24.9</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
         </tr><tr class="row-观望" data-sector="能源化工">
           <td class="c-code">eb</td>
           <td class="c-name">苯乙烯主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
-          <td>❌死叉</td>
-          <td style="color:#9ca3af;font-weight:600">11.8</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">24.9</td>
+          <td class="c-entry">—</td>
+          <td class="c-stop">—</td>
+          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
+          <td class="c-reason">周线多，级别未共振</td>
+        </tr><tr class="row-观望" data-sector="金融">
+          <td class="c-code">ec</td>
+          <td class="c-name">欧线集运主连</td>
+          <td class="c-sec">金融</td>
+          <td>🟢多</td>
+          <td>—</td>
+          <td style="color:#16a34a;font-weight:600">53.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -805,7 +805,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">35.1</td>
+          <td style="color:#9ca3af;font-weight:600">19.8</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -816,7 +816,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">19.4</td>
+          <td style="color:#9ca3af;font-weight:600">12.1</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -827,7 +827,7 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">黑色建材</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">29.8</td>
+          <td style="color:#9ca3af;font-weight:600">19.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -836,42 +836,31 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-code">l</td>
           <td class="c-name">聚乙烯主连</td>
           <td class="c-sec">能源化工</td>
-          <td>⚪平</td>
+          <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">26.0</td>
+          <td style="color:#16a34a;font-weight:600">20.3</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线平，级别未共振</td>
+          <td class="c-reason">周线多，级别未共振</td>
         </tr><tr class="row-观望" data-sector="能源化工">
-          <td class="c-code">op</td>
-          <td class="c-name">胶版纸主连</td>
+          <td class="c-code">lu</td>
+          <td class="c-name">低硫燃料油主连</td>
           <td class="c-sec">能源化工</td>
-          <td>🔴空</td>
+          <td>🟢多</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.9</td>
+          <td style="color:#9ca3af;font-weight:600">9.6</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="金属">
-          <td class="c-code">pb</td>
-          <td class="c-name">沪铅主连</td>
-          <td class="c-sec">金属</td>
-          <td>🔴空</td>
-          <td>—</td>
-          <td style="color:#16a34a;font-weight:600">28.2</td>
-          <td class="c-entry">—</td>
-          <td class="c-stop">—</td>
-          <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
+          <td class="c-reason">周线多，级别未共振</td>
         </tr><tr class="row-观望" data-sector="能源化工">
           <td class="c-code">pp</td>
           <td class="c-name">PP主连</td>
           <td class="c-sec">能源化工</td>
           <td>🟢多</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">27.3</td>
+          <td style="color:#9ca3af;font-weight:600">20.0</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
@@ -882,22 +871,22 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
           <td class="c-sec">金属</td>
           <td>🔴空</td>
           <td>—</td>
-          <td style="color:#9ca3af;font-weight:600">15.4</td>
+          <td style="color:#9ca3af;font-weight:600">13.5</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
           <td class="c-reason">周线空，级别未共振</td>
-        </tr><tr class="row-观望" data-sector="金属">
-          <td class="c-code">zn</td>
-          <td class="c-name">沪锌主连</td>
-          <td class="c-sec">金属</td>
-          <td>🔴空</td>
+        </tr><tr class="row-观望" data-sector="黑色建材">
+          <td class="c-code">ss</td>
+          <td class="c-name">不锈钢主连</td>
+          <td class="c-sec">黑色建材</td>
+          <td>⚪平</td>
           <td>—</td>
-          <td style="color:#16a34a;font-weight:600">23.8</td>
+          <td style="color:#16a34a;font-weight:600">22.2</td>
           <td class="c-entry">—</td>
           <td class="c-stop">—</td>
           <td><span class="sig-badge" style="color:#6b7280;background:#f3f4f6">观望</span></td>
-          <td class="c-reason">周线空，级别未共振</td>
+          <td class="c-reason">周线平，级别未共振</td>
         </tr>
       </tbody>
     </table>
@@ -906,8 +895,8 @@ td.c-reason { text-align:left; font-size:10px; color:#6b7280; max-width:160px; o
 
 <div class="footer">
   <div>策略参数: 周线EMA60定方向 ｜ 2h EMA26/60+ADX(14)&gt;20入场 ｜ ATR(14)×2.5止损</div>
-  <div>数据源: TQSdk 主连加权价 ｜ 78个品种(持仓量&gt;1万)</div>
-  <div style="margin-top:4px">⚠️ 仅供研究参考，不构成投资建议。生成于 2026-12-30 19:31:13</div>
+  <div>数据源: TQSdk 主连加权价 ｜ 77个品种(持仓量&gt;1万)</div>
+  <div style="margin-top:4px">⚠️ 仅供研究参考，不构成投资建议。生成于 2026-12-31 19:31:36</div>
 </div>
 <script>
 document.querySelectorAll('.sector-btn').forEach(function(btn){
